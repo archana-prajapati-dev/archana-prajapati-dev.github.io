@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Archana Prajapati – Full-Stack .NET Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Gujarati:wght@500;700&display=swap">
+<style>
+:root{--bg:#F3F5F9;--surface:#FFFFFF;--ink:#1B2440;--muted:#56607A;--line:#D5DBE8;--accent:#0F766E;--accent-ink:#FFFFFF;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121829;--surface:#1A2238;--ink:#E8ECF6;--muted:#9AA6C2;--line:#2B3554;--accent:#4FD1C5;--accent-ink:#0B1020;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121829;--surface:#1A2238;--ink:#E8ECF6;--muted:#9AA6C2;--line:#2B3554;--accent:#4FD1C5;--accent-ink:#0B1020;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 72px;border-bottom:1px solid var(--line)}
+.hero .script{font:700 clamp(44px,11vw,120px)/1 "Noto Sans Gujarati","Nirmala UI",sans-serif;margin:0;letter-spacing:-.01em}
+.hero .latin{font:600 clamp(22px,4vw,34px)/1.3 "IBM Plex Sans",sans-serif;margin:12px 0 0}
+.hero p.lead{max-width:56ch;color:var(--muted);margin:20px 0 28px;font-size:19px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--ink)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font:600 28px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 28px}
+.about{max-width:62ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.skills h3{font-size:17px;margin:0 0 8px;color:var(--accent)}
+.skills ul{margin:0;padding:0;list-style:none}
+.skills li{padding:6px 0;border-top:1px solid var(--line)}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
+.project h3{font-size:22px;margin:0 0 4px}
+.project .sub{color:var(--muted);margin:0 0 16px}
+.project ul{margin:0 0 18px;padding-left:20px}
+.project li{margin:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px;color:var(--muted);margin:0}
+.job{display:grid;grid-template-columns:170px 1fr;gap:8px 24px}
+.job .when{color:var(--muted)}
+.job h3{margin:0;font-size:19px}
+.job p{margin:6px 0 0;max-width:60ch}
+.contact p{max-width:52ch;color:var(--muted)}
+.contact dl{display:grid;grid-template-columns:110px 1fr;gap:10px 16px;margin:24px 0 0}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0}
+footer{padding:28px 0 40px;color:var(--muted);font-size:15px}
+@media (max-width:640px){.job{grid-template-columns:1fr}nav a{margin-left:14px}}
+@media (prefers-reduced-motion:no-preference){.hero .script{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <strong>Archana Prajapati</strong>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1 class="script" lang="gu">અર્ચના પ્રજાપતિ</h1>
+  <p class="latin">Archana Prajapati, full-stack .NET developer</p>
+  <p class="lead">I build data-heavy web applications with ASP.NET Core and SQL Server, including a platform that manages and prints scripture in Gujarati, Hindi, and English.</p>
+  <div class="btns"><a class="btn primary" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+</div>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="about">
+    <p>I’m a software developer at Polyxer, based in Gujarat, India, with [X] years of experience in the .NET stack. I work across the whole application: database design, backend APIs, and the screens people use every day.</p>
+    <p>I like small, careful changes that solve the problem without disturbing code that already works, and I’m comfortable debugging performance and data issues in large, real systems.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Backend</h3><ul><li>C# and .NET 8</li><li>ASP.NET Core MVC and Web API</li><li>Entity Framework Core</li><li>Quartz.NET background jobs</li><li>OpenXML document generation</li></ul></div>
+    <div><h3>Data</h3><ul><li>SQL Server</li><li>Stored procedures and migrations</li><li>Redis caching</li></ul></div>
+    <div><h3>Frontend</h3><ul><li>jQuery</li><li>AG Grid</li><li>Bootstrap and modals</li></ul></div>
+    <div><h3>DevOps</h3><ul><li>Jenkins</li><li>GitLab CI/CD</li><li>IIS deployment on multiple VMs</li></ul></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Work</h2>
+  <article class="project">
+    <h3>Gitarth Ganga (GGCoding)</h3>
+    <p class="sub">A scripture data platform for managing and printing Granth content</p>
+    <ul>
+      <li>Manages multilingual content in Gujarati, Hindi, and English through a WebUI and a WebAPI project.</li>
+      <li>Generates print-ready Word documents with OpenXML for context tables and Uddharan records.</li>
+      <li>Runs scheduled publishing with Quartz.NET and speeds up reads with Redis.</li>
+      <li>Migrated master data between databases, including author and party records.</li>
+      <li>Deployed on IIS across several servers through Jenkins and GitLab pipelines.</li>
+    </ul>
+    <ul class="tags"><li>.NET 8</li><li>ASP.NET Core</li><li>EF Core</li><li>SQL Server</li><li>Quartz.NET</li><li>Redis</li><li>AG Grid</li></ul>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="when">[Start year] – Present</div>
+    <div><h3>Software Developer, Polyxer</h3><p>Full-stack development on the Gitarth Ganga platform: features, bug fixes, data migrations, and release pipelines.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>I’m open to new projects and to connecting with other developers.</p>
+  <dl>
+    <dt>Email</dt><dd><a href="mailto:you@example.com">you@example.com</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/archana-prajapati-689ab2216">linkedin.com/in/archana-prajapati-689ab2216</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/your-name">github.com/your-name</a></dd>
+  </dl>
+</section>
+</main>
+
+<footer>© 2026 Archana Prajapati</footer>
+</div>
+</body>
+</html>
